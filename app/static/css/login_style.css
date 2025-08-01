@@ -1,0 +1,116 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #111;
+  color: #fff;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 360px;   /* Galaxy S24 기준 CSS width */
+  height: 780px;  /* Galaxy S24 기준 CSS height */
+  background-color: #0E0E0E;
+  border-radius: 30px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  position: relative;
+}
+
+.logo-text {
+  font-size: 2.3rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-top: 140px;
+  text-align: center;
+}
+
+.ant-image {
+  width: 320px;
+  margin: 90px 0 25px;
+}
+
+.input-box {
+  background: #ffffff;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  width: 90%;
+}
+
+.input-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  color: #000000;              /* 입력 중인 텍스트 색상 */
+  width: 100%;
+  font-size: 1rem;
+}
+
+/* placeholder 색상 변경 */
+.input-box input::placeholder {
+  color: #cdcdcd;              /* 플레이스홀더 글자 색상 */
+  opacity: 1;               /* 일부 브라우저에서 흐리게 보이는 문제 방지 */
+}
+
+
+.login-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  width: 40%;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin: 10px 0 20px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.options {
+  font-size: 0.85rem;
+  color: #aaa;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.options a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.social-login img {
+  width: 40px;
+  cursor: pointer;
+}
+
+.signup {
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.signup a {
+  color: #fff;
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+

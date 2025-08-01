@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  antogether_backend:
+    # 현재 디렉터리의 Dockerfile을 사용해 이미지를 빌드
+    build: .
+    ports:
+      # 호스트의 5000번 포트를 컨테이너의 5000번 포트와 연결
+      - "5000:5000"
+    volumes:
+      # 로컬 코드 변경사항을 컨테이너에 실시간 반영 (개발용)
+      - .:/app
+    env_file:
+      # .env 파일의 환경 변수를 컨테이너에 전달
+      - .env
+

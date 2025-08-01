@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANT TOGETHER - 로그인</title>
+  <link rel="stylesheet" href="../static/css/login_style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <img src="../static/images/ant-icon.png" alt="ant" class="ant-image">
+
+    <div class="input-box">
+      <i class="fas fa-user"></i>
+      <input type="text" id="loginId" placeholder="Antogether ID">
+    </div>
+
+    <div class="input-box">
+      <i class="fas fa-lock"></i>
+      <input type="password" id="loginPassword" placeholder="비밀번호">
+    </div>
+
+    <button class="login-btn" id="loginBtn">로그인</button>
+
+    <div class="options">
+      <label><input type="checkbox" checked> 로그인 유지</label>
+      <a href="#">아이디 찾기</a> |
+      <a href="#">비밀번호 찾기</a>
+    </div>
+
+    <div class="social-login">
+      <img src="../static/images/naver.png" alt="naver">
+      <img src="../static/images/kakao.png" alt="kakao">
+      <img src="../static/images/google.png" alt="google">
+      <img src="../static/images/apple.png" alt="apple">
+    </div>
+
+    <div class="signup">
+      <a href="/register">회원가입</a>
+    </div>
+  </div>
+  
+  <script src="../static/js/auth_script.js"></script>
+</body>
+</html>

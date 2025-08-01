@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>회원가입 - ANT TOGETHER</title>
+  <link rel="stylesheet" href="../static/css/new_login_style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="signup-container">
+    <div class="header">
+      <span class="title">회원가입</span>
+      <a href="/login" class="close-button">&times;</a>
+    </div>
+    <div class="hr-line"></div>
+    
+    <div class="logo-text">
+      <img src="../static/images/ant-icon.png" alt="ant" class="ant-icon">
+    </div>
+
+    <div class="input-box">
+      <input type="text" id="signupName" placeholder="이름">
+    </div>
+    <div class="input-box">
+      <input type="text" id="signupId" placeholder="Antogether ID">
+    </div>
+    <div class="input-box">
+      <input type="text" id="signupEmail" placeholder="이메일">
+    </div>
+    <div class="input-box">
+      <input type="password" id="signupPassword" placeholder="비밀번호">
+    </div>
+
+    <button class="default-signup" id="signupBtn">회원 가입하기</button>
+  </div>
+
+  <script src="../static/js/auth_script.js"></script>
+</body>
+</html>
